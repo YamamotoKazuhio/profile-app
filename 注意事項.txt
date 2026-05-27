@@ -1,0 +1,21 @@
+注意メモ
+
+http;//profile-app.test/起動時には、以下コマンドを実行する。
+
+C:\Users\Lenovo>cd Desktop\profile-app
+
+C:\Users\Lenovo\Desktop\profile-app>npm run dev
+
+> dev
+> vite
+
+
+  VITE v7.3.2  ready in 848 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+  LARAVEL v12.56.0  plugin v2.1.0
+
+  ➜  APP_URL: http://profile-app.test

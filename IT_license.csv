@@ -1,0 +1,70 @@
+﻿id,カテゴリ,サブカテゴリ,資格名,表示順
+1,IPA 国家試験,レベル1（ ITリテラシー）,ITパスポート試験 (IP),1
+2,IPA 国家試験,レベル2（ ITの基本）,情報セキュリティマネジメント試験 (SG),2
+3,IPA 国家試験,レベル2（ ITの基本）,基本情報技術者試験 (FE),3
+4,IPA 国家試験,レベル3（ ITの応用）,応用情報技術者試験 (AP),4
+5,IPA 国家試験,レベル4（高度情報処理技術者試験）,ITストラテジスト試験 (ST),5
+6,IPA 国家試験,レベル4（高度情報処理技術者試験）,システムアーキテクト試験 (SA),6
+7,IPA 国家試験,レベル4（高度情報処理技術者試験）,ネットワークスペシャリスト試験 (NW),7
+8,IPA 国家試験,レベル4（高度情報処理技術者試験）,データベーススペシャリスト試験 (DB),8
+9,IPA 国家試験,レベル4（高度情報処理技術者試験）,エンベデッドシステムスペシャリスト試験 (ES),9
+10,IPA 国家試験,レベル4（高度情報処理技術者試験）,プロジェクトマネージャ試験 (PM),10
+11,IPA 国家試験,レベル4（高度情報処理技術者試験）,ITサービスマネージャ試験 (SM),11
+12,IPA 国家試験,レベル4（高度情報処理技術者試験）,システム監査技術者試験 (AU),12
+13,IPA 国家試験,レベル4（高度情報処理技術者試験）,情報処理安全確保支援士試験 (SC),13
+14,クラウド・インフラ・DevOps資格,AWS,AWS Certified Cloud Practitioner（初心者向け） ,14
+15,クラウド・インフラ・DevOps資格,AWS,AWS Certified Solutions Architect – Associate / Professional ,15
+16,クラウド・インフラ・DevOps資格,AWS,AWS Certified Developer – Associate ,16
+17,クラウド・インフラ・DevOps資格,AWS,AWS Certified SysOps Administrator – Associate,17
+18,クラウド・インフラ・DevOps資格,AWS,AWS Certified DevOps Engineer – Professional ,18
+19,クラウド・インフラ・DevOps資格,AWS,AWS Certified Security – Specialty ,19
+20,クラウド・インフラ・DevOps資格,Microsoft,Microsoft Certified: Azure Fundamentals (AZ-900) ,20
+21,クラウド・インフラ・DevOps資格,Microsoft,Microsoft Certified: Azure Administrator Associate (AZ-104) ,21
+22,クラウド・インフラ・DevOps資格,Microsoft,Microsoft Certified: Azure Solutions Architect Expert (AZ-305) ,22
+23,クラウド・インフラ・DevOps資格,Microsoft,Microsoft Certified: Azure DevOps Engineer Expert (AZ-400) ,23
+24,クラウド・インフラ・DevOps資格,Microsoft,Microsoft Certified: Azure Security Engineer Associate (AZ-500) ,24
+25,クラウド・インフラ・DevOps資格,Google,Google Associate Cloud Engineer（入門向け） ,25
+26,クラウド・インフラ・DevOps資格,Google,Google Professional Cloud Architect ,26
+27,クラウド・インフラ・DevOps資格,Google,Google Professional Data Engineer ,27
+28,クラウド・インフラ・DevOps資格,Google,Google Professional Cloud Developer ,28
+29,クラウド・インフラ・DevOps資格,Google,Google Professional Cloud Security Engineer ,29
+30,クラウド・インフラ・DevOps資格,CompTIA,CompTIA Cloud Essentials+（クラウドの基礎） ,30
+31,クラウド・インフラ・DevOps資格,CompTIA,CompTIA Cloud+（中級者向け） ,31
+32,クラウド・インフラ・DevOps資格,-,Certified Kubernetes Administrator (CKA) ,32
+33,クラウド・インフラ・DevOps資格,-,HashiCorp Certified: Terraform Associate ,33
+34,開発・プログラミング,AWS,AWS Certified Developer – Associate ,34
+35,開発・プログラミング,CompTIA,CompTIA IT Fundamentals+ (ITF+) ,35
+36,開発・プログラミング,Microsoft,Azure Developer Associate (AZ-204) ,36
+37,開発・プログラミング,Microsoft,Microsoft Certified: DevOps Engineer Expert (AZ-400) ,37
+38,開発・プログラミング,Oracle,Oracle Java Certification（OCAJP） ,38
+39,開発・プログラミング,Oracle,Oracle Java Certification（OCPJP） ,39
+40,開発・プログラミング,Oracle,Oracle Java SE 11 Developer (1Z0-819) ,40
+41,開発・プログラミング,Python,Python Institute: PCEP ,41
+42,開発・プログラミング,Python,Python Institute: PCAP ,42
+43,開発・プログラミング,-,PMI Agile Certified Practitioner (PMI-ACP) ,43
+44,開発・プログラミング,-,C Programming Language Certified Associate（CLA） ,44
+45,開発・プログラミング,-,Zend Certified PHP Engineer ,45
+46,開発・プログラミング,-,Certified Kubernetes Application Developer (CKAD) ,46
+47,開発・プログラミング,-,ISTQB Certified Tester ,47
+48,セキュリティ資格,-,情報処理安全確保支援士（登録セキスペ） ,48
+49,セキュリティ資格,-,情報セキュリティマネジメント試験（SG） ,49
+50,セキュリティ資格,CompTIA,CompTIA Security+（日本語対応） ,50
+51,セキュリティ資格,Certified,CISSP (Certified Information Systems Security Professional) ,51
+52,セキュリティ資格,Certified,CEH (Certified Ethical Hacker) ,52
+53,セキュリティ資格,Certified,CISA (Certified Information Systems Auditor) ,53
+54,セキュリティ資格,Certified,CISM (Certified Information Security Manager) ,54
+55,セキュリティ資格,Certified,OSCP (Offensive Security Certified Professional) ,55
+56,サーバー系資格,Linux,LPIC（Linux Professional Institute Certification） ,56
+57,サーバー系資格,Microsoft,Windows Server Hybrid Administrator Associate ,57
+58,サーバー系資格,Red Hat,Red Hat Certified Engineer (RHCE) ,58
+59,サーバー系資格,Red Hat,Red Hat Certified System Administrator (RHCSA) ,59
+60,サーバー系資格,Vmware,VMware Certified Professional (VCP) ,60
+61,サーバー系資格,Oracle,"Oracle Certified Professional, MySQL Database Administrator ",61
+62,ネットワーク系資格,Cisco,Cisco Certified Network Associate (CCNA) ,62
+63,ネットワーク系資格,Cisco,Cisco Certified Network Professional (CCNP) ,63
+64,ネットワーク系資格,CompTIA,CompTIA Network+ ,64
+65,ネットワーク系資格,-,Juniper Networks Certified Internet Associate (JNCIA) ,65
+66,ネットワーク系資格,-,Wireshark Certified Network Analyst (WCNA) ,66
+67,ネットワーク系資格,-,Certified Wireless Network Professional (CWNP) ,67
+68,ネットワーク系資格,-,Palo Alto Networks Certified Network Security Engineer (PCNSE) ,68
+69,ネットワーク系資格,-,F5 Certified BIG-IP Administrator ,69
