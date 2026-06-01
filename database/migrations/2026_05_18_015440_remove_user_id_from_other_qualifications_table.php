@@ -13,16 +13,11 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('other_qualifications', function (Blueprint $table) {
-            // SQLiteなどのテスト環境や、外部キーが存在しない場合のエラーを防ぐ
-            if (DB::getDriverName() !== 'sqlite') {
-                try {
-                    $table->dropForeign(['user_id']);
-                } catch (\Exception $e) {
-                    // 外部キーが存在しなくてもエラーを無視して進む
-                }
-            }
-            
+            Schema::table('other_qualifications', function (Blueprint $table) {
+            // 外部キーの削除処理（dropForeign）を丸ごとカットし、
+            // カラムの削除だけにします
             $table->dropColumn('user_id');
+        });
         });
     }
 
