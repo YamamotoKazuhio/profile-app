@@ -27,7 +27,9 @@ class AuthenticationTest extends TestCase
         ]);
 
         $this->assertAuthenticated();
-        $response->assertRedirect(route('dashboard', absolute: false));
+        
+        // ログイン後は /profile へリダイレクトする現在の仕様を検証
+        $response->assertRedirect('/profile');
     }
 
     public function test_users_can_not_authenticate_with_invalid_password(): void
