@@ -6,25 +6,32 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * ƒ}ƒCƒOƒŒ[ƒVƒ‡ƒ“ŽÀsŽž‚Ìˆ— (ƒJƒ‰ƒ€‚Ìíœ)
+   /**
+     * ãƒžã‚¤ã‚°ãƒ¬ãƒ¼ã‚·ãƒ§ãƒ³å®Ÿè¡Œæ™‚ã®å‡¦ç† (ã‚«ãƒ©ãƒ ã®å‰Šé™¤)
      */
     public function up(): void
     {
         Schema::table('other_qualifications', function (Blueprint $table) {
-            // ?? ŠO•”ƒL[§–ñ‚ðæ‚É‰ðœ‚µ‚Ä‚©‚çAƒJƒ‰ƒ€‚ðíœ‚µ‚Ü‚·
-            $table->dropForeign(['user_id']);
+            // SQLiteãªã©ã®ãƒ†ã‚¹ãƒˆç’°å¢ƒã‚„ã€å¤–éƒ¨ã‚­ãƒ¼ãŒå­˜åœ¨ã—ãªã„å ´åˆã®ã‚¨ãƒ©ãƒ¼ã‚’é˜²ã
+            if (DB::getDriverName() !== 'sqlite') {
+                try {
+                    $table->dropForeign(['user_id']);
+                } catch (\Exception $e) {
+                    // å¤–éƒ¨ã‚­ãƒ¼ãŒå­˜åœ¨ã—ãªãã¦ã‚‚ã‚¨ãƒ©ãƒ¼ã‚’ç„¡è¦–ã—ã¦é€²ã‚€
+                }
+            }
+            
             $table->dropColumn('user_id');
         });
     }
 
     /**
-     * ƒ[ƒ‹ƒoƒbƒNiŒ³‚É–ß‚·jŽž‚Ìˆ—
+     * ï¿½ï¿½ï¿½[ï¿½ï¿½ï¿½oï¿½bï¿½Nï¿½iï¿½ï¿½ï¿½É–ß‚ï¿½ï¿½jï¿½ï¿½ï¿½Ìï¿½ï¿½ï¿½
      */
     public function down(): void
     {
         Schema::table('other_qualifications', function (Blueprint $table) {
-            // ‚à‚µŒ³‚É–ß‚·ê‡‚ÍAÄ“xƒJƒ‰ƒ€‚ÆŠO•”ƒL[‚ðì¬‚·‚é
+            // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½É–ß‚ï¿½ï¿½ê‡ï¿½ÍAï¿½Ä“xï¿½Jï¿½ï¿½ï¿½ï¿½ï¿½ÆŠOï¿½ï¿½ï¿½Lï¿½[ï¿½ï¿½ï¿½ì¬ï¿½ï¿½ï¿½ï¿½
             $table->foreignId('user_id')->nullable()->constrained()->onDelete('cascade');
         });
     }};
