@@ -3,10 +3,11 @@
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
+use Illuminate\Support\Facades\DB; // ← ★これを必ず追加してください！
 
 return new class extends Migration
 {
-   /**
+    /**
      * マイグレーション実行時の処理 (カラムの削除)
      */
     public function up(): void
@@ -26,12 +27,12 @@ return new class extends Migration
     }
 
     /**
-     * ���[���o�b�N�i���ɖ߂��j���̏���
+     * ロールバック（元に戻す）時の処理
      */
     public function down(): void
     {
         Schema::table('other_qualifications', function (Blueprint $table) {
-            // �������ɖ߂��ꍇ�́A�ēx�J�����ƊO���L�[���쐬����
             $table->foreignId('user_id')->nullable()->constrained()->onDelete('cascade');
         });
-    }};
+    }
+};
